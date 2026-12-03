@@ -10,8 +10,8 @@
     "untested": 3
   },
   "proposedRules": {
-    "complete": 11,
-    "partial": 4,
+    "complete": 10,
+    "partial": 5,
     "inconsistent": 0,
     "untested": 35
   },
@@ -11396,10 +11396,9 @@
       "ruleName": "ARIA global properties not used where prohibited",
       "ruleApproved": false,
       "procedureNames": [
-        "E958",
-        "E961"
+        "E958"
       ],
-      "consistency": "complete",
+      "consistency": "partial",
       "accessibilityRequirements": {
         "correct": true,
         "expected": [],
@@ -11408,8 +11407,8 @@
         ]
       },
       "coverage": {
-        "covered": 9,
-        "untested": 0,
+        "covered": 8,
+        "untested": 1,
         "cantTell": 0,
         "testCaseTotal": 9
       },
@@ -11423,12 +11422,6 @@
           "procedureResults": [
             {
               "procedureName": "E958",
-              "outcomes": [
-                "passed"
-              ]
-            },
-            {
-              "procedureName": "E961",
               "outcomes": [
                 "passed"
               ]
@@ -11447,12 +11440,6 @@
               "outcomes": [
                 "passed"
               ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "passed"
-              ]
             }
           ]
         },
@@ -11465,12 +11452,6 @@
           "procedureResults": [
             {
               "procedureName": "E958",
-              "outcomes": [
-                "passed"
-              ]
-            },
-            {
-              "procedureName": "E961",
               "outcomes": [
                 "passed"
               ]
@@ -11489,12 +11470,6 @@
               "outcomes": [
                 "failed"
               ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "passed"
-              ]
             }
           ]
         },
@@ -11509,12 +11484,6 @@
               "procedureName": "E958",
               "outcomes": [
                 "failed"
-              ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "passed"
               ]
             }
           ]
@@ -11531,12 +11500,6 @@
               "outcomes": [
                 "failed"
               ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "passed"
-              ]
             }
           ]
         },
@@ -11552,32 +11515,20 @@
               "outcomes": [
                 "failed"
               ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "passed"
-              ]
             }
           ]
         },
         {
-          "testcaseId": "c4a2fe12d5a48f7ace66475d3791e051ddefa807",
+          "testcaseId": "d2abba923939b3ef37ff7900eb9d1d3f37993e53",
           "testCaseName": "Failed Example 5",
-          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/c4a2fe12d5a48f7ace66475d3791e051ddefa807.html",
+          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/d2abba923939b3ef37ff7900eb9d1d3f37993e53.html",
           "testCaseApproved": false,
           "expected": "failed",
           "procedureResults": [
             {
               "procedureName": "E958",
               "outcomes": [
-                "passed"
-              ]
-            },
-            {
-              "procedureName": "E961",
-              "outcomes": [
-                "failed"
+                "untested"
               ]
             }
           ]
@@ -11591,12 +11542,6 @@
           "procedureResults": [
             {
               "procedureName": "E958",
-              "outcomes": [
-                "passed"
-              ]
-            },
-            {
-              "procedureName": "E961",
               "outcomes": [
                 "passed"
               ]
