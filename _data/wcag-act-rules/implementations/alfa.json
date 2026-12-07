@@ -9446,7 +9446,7 @@
       },
       "coverage": {
         "covered": 7,
-        "untested": 0,
+        "untested": 1,
         "cantTell": 0,
         "testCaseTotal": 9
       },
@@ -9557,16 +9557,16 @@
           ]
         },
         {
-          "testcaseId": "c4a2fe12d5a48f7ace66475d3791e051ddefa807",
+          "testcaseId": "d2abba923939b3ef37ff7900eb9d1d3f37993e53",
           "testCaseName": "Failed Example 5",
-          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/c4a2fe12d5a48f7ace66475d3791e051ddefa807.html",
+          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/d2abba923939b3ef37ff7900eb9d1d3f37993e53.html",
           "testCaseApproved": false,
           "expected": "failed",
           "procedureResults": [
             {
               "procedureName": "sia-r18",
               "outcomes": [
-                "inapplicable"
+                "untested"
               ]
             }
           ]
