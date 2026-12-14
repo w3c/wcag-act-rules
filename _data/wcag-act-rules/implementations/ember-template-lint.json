@@ -5394,9 +5394,9 @@
       },
       "coverage": {
         "covered": 11,
-        "untested": 0,
+        "untested": 2,
         "cantTell": 3,
-        "testCaseTotal": 18
+        "testCaseTotal": 20
       },
       "testCaseResults": [
         {
@@ -5535,6 +5535,21 @@
           ]
         },
         {
+          "testcaseId": "b1eaa7fd41517bbc520bbf516dd0b0451152f416",
+          "testCaseName": "Passed Example 10",
+          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/b1eaa7fd41517bbc520bbf516dd0b0451152f416.html",
+          "testCaseApproved": false,
+          "expected": "passed",
+          "procedureResults": [
+            {
+              "procedureName": "no-invalid-link-text",
+              "outcomes": [
+                "untested"
+              ]
+            }
+          ]
+        },
+        {
           "testcaseId": "b2a671d96ac510ccc6e34dd58a141d13bb196508",
           "testCaseName": "Failed Example 1",
           "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/b2a671d96ac510ccc6e34dd58a141d13bb196508.html",
@@ -5620,6 +5635,21 @@
               "procedureName": "no-invalid-link-text",
               "outcomes": [
                 "passed"
+              ]
+            }
+          ]
+        },
+        {
+          "testcaseId": "7dd9f45c0bcd592473aa23d12cc47f4413ef20ac",
+          "testCaseName": "Failed Example 7",
+          "testCaseUrl": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/7dd9f45c0bcd592473aa23d12cc47f4413ef20ac.html",
+          "testCaseApproved": false,
+          "expected": "failed",
+          "procedureResults": [
+            {
+              "procedureName": "no-invalid-link-text",
+              "outcomes": [
+                "untested"
               ]
             }
           ]
