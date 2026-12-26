@@ -12,8 +12,8 @@
   "vendor": "AccessLint",
   "release": {
     "@type": "Version",
-    "revision": "0.21.0",
-    "created": "2026-08-10"
+    "revision": "0.21.0+git.322902b",
+    "created": "2026-12-26"
   },
   "assertedThat": [
     {
@@ -681,7 +681,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6a7281/d5d5467bced8e0eb2174ee42184258634c03421b.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6a7281/d5d5467bced8e0eb2174ee42184258634c03421b.xml"
       },
       "test": {
         "@type": "TestCase",
@@ -1869,7 +1869,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/24afc2/eeca04eb6d00ab0aca01d460f0861f3328d4992d.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/24afc2/eeca04eb6d00ab0aca01d460f0861f3328d4992d.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -2287,7 +2287,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9e45ec/cc484992ddeab663aa5e490f3fd71806c9bd8528.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9e45ec/cc484992ddeab663aa5e490f3fd71806c9bd8528.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -2793,7 +2793,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/78fd32/e998ec72eef90b46574b39d2657ef278b61b51eb.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/78fd32/e998ec72eef90b46574b39d2657ef278b61b51eb.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -4773,7 +4773,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bf051a/1b73557d29073ecd327790ca1a6e343b4395b2ab.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bf051a/1b73557d29073ecd327790ca1a6e343b4395b2ab.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -4787,7 +4787,7 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:passed"
+        "outcome": "earl:inapplicable"
       }
     },
     {
@@ -5015,7 +5015,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2779a5/ecc29b73e37b6a125b3fd9767068dcaa368d467a.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2779a5/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -5029,7 +5029,7 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:passed"
+        "outcome": "earl:inapplicable"
       }
     },
     {
@@ -8865,7 +8865,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/b584aa8aeb33814a0ecb63fd9ed4d97f2211f837.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/b584aa8aeb33814a0ecb63fd9ed4d97f2211f837.svg"
       },
       "test": {
         "@type": "TestCase",
@@ -8879,7 +8879,7 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:passed"
+        "outcome": "earl:inapplicable"
       }
     },
     {
@@ -8887,7 +8887,7 @@
       "mode": "earl:automatic",
       "subject": {
         "@type": "TestSubject",
-        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/58847c387d3b2cfa7e57c6ed613a8f31569cfd30.html"
+        "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/58847c387d3b2cfa7e57c6ed613a8f31569cfd30.xml"
       },
       "test": {
         "@type": "TestCase",
@@ -8901,7 +8901,7 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:passed"
+        "outcome": "earl:inapplicable"
       }
     },
     {
@@ -9187,7 +9187,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "external stylesheet"
       }
     },
     {
@@ -9209,7 +9210,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "external stylesheet"
       }
     },
     {
@@ -9231,7 +9233,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "external stylesheet"
       }
     },
     {
@@ -9473,7 +9476,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "Shadow DOM"
       }
     },
     {
@@ -9649,7 +9653,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "Shadow DOM"
       }
     },
     {
@@ -10155,7 +10160,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "Shadow DOM"
       }
     },
     {
@@ -10397,7 +10403,8 @@
       },
       "result": {
         "@type": "TestResult",
-        "outcome": "earl:cantTell"
+        "outcome": "earl:cantTell",
+        "info": "Shadow DOM"
       }
     },
     {

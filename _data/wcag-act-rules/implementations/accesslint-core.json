@@ -1,8 +1,8 @@
 {
   "vendor": "accesslint",
   "name": "@accesslint/core",
-  "version": "0.21.0",
-  "lastModified": "11 August 2026",
+  "version": "0.21.0+git.322902b",
+  "lastModified": "26 December 2026",
   "approvedRules": {
     "complete": 5,
     "partial": 29,
@@ -3712,7 +3712,7 @@
             {
               "procedureName": "readable/html-lang-valid",
               "outcomes": [
-                "passed"
+                "inapplicable"
               ]
             }
           ]
@@ -3901,7 +3901,7 @@
             {
               "procedureName": "navigable/document-title",
               "outcomes": [
-                "passed"
+                "inapplicable"
               ]
             }
           ]
@@ -6841,7 +6841,7 @@
             {
               "procedureName": "readable/html-has-lang",
               "outcomes": [
-                "passed"
+                "inapplicable"
               ]
             }
           ]
@@ -6856,7 +6856,7 @@
             {
               "procedureName": "readable/html-has-lang",
               "outcomes": [
-                "passed"
+                "inapplicable"
               ]
             }
           ]
