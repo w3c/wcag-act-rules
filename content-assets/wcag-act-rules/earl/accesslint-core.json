@@ -12,8 +12,8 @@
   "vendor": "AccessLint",
   "release": {
     "@type": "Version",
-    "revision": "0.21.0+git.322902b",
-    "created": "2026-12-26"
+    "revision": "1.0.0",
+    "created": "2026-12-27"
   },
   "assertedThat": [
     {
