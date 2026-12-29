@@ -2,7 +2,7 @@
   "vendor": "Total Validator",
   "name": "Total Validator",
   "version": "17.4.0",
-  "lastModified": "12 November 2026",
+  "lastModified": "29 December 2026",
   "approvedRules": {
     "complete": 29,
     "partial": 1,
@@ -10,8 +10,8 @@
     "untested": 7
   },
   "proposedRules": {
-    "complete": 9,
-    "partial": 5,
+    "complete": 10,
+    "partial": 4,
     "inconsistent": 0,
     "untested": 36
   },
@@ -8888,7 +8888,7 @@
       "procedureNames": [
         "E958"
       ],
-      "consistency": "partial",
+      "consistency": "complete",
       "accessibilityRequirements": {
         "correct": true,
         "expected": [],
@@ -8897,8 +8897,8 @@
         ]
       },
       "coverage": {
-        "covered": 8,
-        "untested": 1,
+        "covered": 9,
+        "untested": 0,
         "cantTell": 0,
         "testCaseTotal": 9
       },
@@ -9018,7 +9018,7 @@
             {
               "procedureName": "E958",
               "outcomes": [
-                "untested"
+                "failed"
               ]
             }
           ]
