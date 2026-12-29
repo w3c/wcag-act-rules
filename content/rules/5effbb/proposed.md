@@ -9,7 +9,7 @@ github:
 feedbackmail: public-wcag-act@w3.org
 footer: |
   <p><strong>Rule Identifier:</strong> 5effbb</p>
-  <p><strong>Date:</strong> Updated 20 August 2026</p>
+  <p><strong>Date:</strong> Updated 14 December 2026</p>
   <p><strong>Authors:</strong> <a href="https://github.com/carlosapaduarte">Carlos Duarte</a>, <a href="https://github.com/marietrudelle">Marie Trudelle</a>, <a href="https://github.com/ramitgarg">Ramit Garg</a>. Contributors: <a href="https://www.w3.org/community/act-r/participants">Participants of the ACT Rules Community Group (CG)</a>.</p>
   <p>This rule conforms to <a href="https://www.w3.org/TR/act-rules-format-1.1/">ACT Rules Format 1.1</a>.</p>
   <p>This rule was written in the <a href="https://w3.org/community/act-r/">ACT Rules Community Group</a>. It is written as part of the EU-funded <a href="https://www.w3.org/WAI/about/projects/wai-tools/">WAI-Tools Project</a>. Implementations are part of the EU funded <a href="https://www.w3.org/WAI/about/projects/wai-coop/">WAI-CooP Project</a>. It will be reviewed by the Accessibility Guidelines Working Group (<a href="https://www.w3.org/groups/wg/ag">AG WG</a>).</p>
@@ -21,7 +21,7 @@ rule_meta:
   original_file: link-in-context-descriptive-5effbb.md
   description: |
     This rule checks that the accessible name of a link together with its context describes its purpose.
-  last_modified: 20 August 2026
+  last_modified: 14 December 2026
   scs_tested:
     - handle: Link Purpose (In Context)
       num: 2.4.4
@@ -258,7 +258,7 @@ The [programmatically determined link context][] (provided by the cell containin
 
 <a class="example-link" title="Passed Example 9" target="_blank" href="https://w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/4e89fcc7903980482fe12350f864ca75963d6efd.html">Open in a new tab</a>
 
-The [programmatically determined link context][] (provided by the element referenced by the `aria-describedby` attribute) and the [accessible name][] (from the link's text) describe the purpose of the links.
+The [programmatically determined link context][] (the [accessible description][], from the element referenced by the `aria-describedby` attribute) and the [accessible name][] (from the link's text) describe the purpose of the links.
 
 ```html
 <h2 id="rule">Button has accessible name</h2>
@@ -274,6 +274,18 @@ The [programmatically determined link context][] (provided by the element refere
 		>
 	</li>
 </ul>
+```
+
+#### Passed Example 10
+
+<a class="example-link" title="Passed Example 10" target="_blank" href="https://w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/b1eaa7fd41517bbc520bbf516dd0b0451152f416.html">Open in a new tab</a>
+
+The [accessible name][] (from the link's text), together with its [programmatically determined link context][] (the [accessible description][], from the `title` attribute), describes the purpose of the link.
+
+```html
+<a href="#desc" title="See the description of this product">More</a>
+
+<p id="desc">This product consists of several web pages.</p>
 ```
 
 ### Failed
@@ -375,6 +387,18 @@ The [accessible name][] (from the link's text) does not describe the purpose of 
 		<td>1.61MB</td>
 	</tr>
 </table>
+```
+
+#### Failed Example 7
+
+<a class="example-link" title="Failed Example 7" target="_blank" href="https://w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/7dd9f45c0bcd592473aa23d12cc47f4413ef20ac.html">Open in a new tab</a>
+
+The [accessible name][] (from the link's text), together with its [programmatically determined link context][] (the [accessible description][], from the element referenced by the `aria-describedby` attribute), does not describe the purpose of the link.
+
+```html
+<a href="https://www.w3.org/WAI/" target="_blank" aria-describedby="new-window">More</a>
+
+<p id="new-window" hidden>Opens in a new window</p>
 ```
 
 ### Inapplicable
@@ -500,13 +524,12 @@ Outcomes used in ACT Rules can be expressed using the [outcome property][] of th
 
 ### Programmatically Determined Link Context {#programmatically-determined-link-context}
 
-The _programmatically determined context_ of a link (or _programmatically determined link context_) is the set of all elements that are [included in the accessibility tree][], and have one or more of the following relationships to the link:
+The _programmatically determined context_ of a link (or _programmatically determined link context_) is the link's [accessible name][], [accessible description][], combined with the set of all elements that are [included in the accessibility tree][], and have one or more of the following relationships to the link:
 
 - being an [ancestor][] of the link in the [flat tree][] with a [semantic role][] of `listitem`; or
 - being the closest [ancestor][] of the link in the [flat tree][] that generates a [block container][]; or
 - being the closest [ancestor][] of the link in the [flat tree][] that has a [semantic role][] of `cell` or `gridcell`; or
-- being a header cell [assigned][] to the closest [ancestor][] of the link in the [flat tree][] that has a [semantic role][] of `cell` or `gridcell`; or
-- being referenced by an `aria-describedby` attribute of the link.
+- being a header cell [assigned][] to the closest [ancestor][] of the link in the [flat tree][] that has a [semantic role][] of `cell` or `gridcell`.
 
 This definition is based on (but not equivalent to) the [WCAG definition of programmatically determined link context](https://www.w3.org/TR/WCAG22/#dfn-programmatically-determined-link-context).
 
@@ -545,6 +568,7 @@ The _WAI ARIA Specifications_ group both the WAI ARIA W3C Recommendation and ARI
 
 [abstract]: https://www.w3.org/TR/wai-aria-1.2/#isAbstract 'ARIA Definition for Abstract Roles'
 [accessibility support base line]: https://www.w3.org/TR/WCAG-EM/#step1c 'Definition of accessibility support base line'
+[accessible description]: https://www.w3.org/TR/accname/#dfn-accessible-description 'Accessible Name and Description Computation, accessible description'
 [accessible name and description computation]: https://www.w3.org/TR/accname 'Accessible Name and Description Computation'
 [accessible name]: #accessible-name 'Definition of Accessible Name'
 [ancestor]: https://dom.spec.whatwg.org/#concept-tree-ancestor 'DOM, ancestor, 2021/11/29'

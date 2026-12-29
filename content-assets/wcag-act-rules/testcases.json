@@ -3,7 +3,7 @@
   "website": "https://www.w3.org/WAI/standards-guidelines/act/rules/",
   "license": "https://act-rules.github.io/pages/license/",
   "description": "Accessibility conformance testing rules for HTML",
-  "count": 1211,
+  "count": 1213,
   "testcases": [
     {
       "ruleId": "674b10",
@@ -23077,6 +23077,27 @@
           "secondary": "This success criterion is **more strict** than this rule. This is because the rule also considers the context of the link, in addition to the link text. Some of the passed examples do not satisfy this success criterion."
         }
       },
+      "expected": "passed",
+      "testcaseId": "b1eaa7fd41517bbc520bbf516dd0b0451152f416",
+      "testcaseTitle": "Passed Example 10",
+      "relativePath": "testcases/5effbb/b1eaa7fd41517bbc520bbf516dd0b0451152f416.html",
+      "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/b1eaa7fd41517bbc520bbf516dd0b0451152f416.html",
+      "rulePage": "https://www.w3.org/WAI/standards-guidelines/act/rules/5effbb/proposed/"
+    },
+    {
+      "ruleId": "5effbb",
+      "ruleName": "Link in context is descriptive",
+      "ruleAccessibilityRequirements": {
+        "wcag20:2.4.4": {
+          "forConformance": true,
+          "failed": "not satisfied",
+          "passed": "further testing needed",
+          "inapplicable": "further testing needed"
+        },
+        "wcag20:2.4.9": {
+          "secondary": "This success criterion is **more strict** than this rule. This is because the rule also considers the context of the link, in addition to the link text. Some of the passed examples do not satisfy this success criterion."
+        }
+      },
       "expected": "failed",
       "testcaseId": "b2a671d96ac510ccc6e34dd58a141d13bb196508",
       "testcaseTitle": "Failed Example 1",
@@ -23187,6 +23208,27 @@
       "testcaseTitle": "Failed Example 6",
       "relativePath": "testcases/5effbb/45d884e81c4ef8234cfbd85d259dd6a64685c9d2.html",
       "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/45d884e81c4ef8234cfbd85d259dd6a64685c9d2.html",
+      "rulePage": "https://www.w3.org/WAI/standards-guidelines/act/rules/5effbb/proposed/"
+    },
+    {
+      "ruleId": "5effbb",
+      "ruleName": "Link in context is descriptive",
+      "ruleAccessibilityRequirements": {
+        "wcag20:2.4.4": {
+          "forConformance": true,
+          "failed": "not satisfied",
+          "passed": "further testing needed",
+          "inapplicable": "further testing needed"
+        },
+        "wcag20:2.4.9": {
+          "secondary": "This success criterion is **more strict** than this rule. This is because the rule also considers the context of the link, in addition to the link text. Some of the passed examples do not satisfy this success criterion."
+        }
+      },
+      "expected": "failed",
+      "testcaseId": "7dd9f45c0bcd592473aa23d12cc47f4413ef20ac",
+      "testcaseTitle": "Failed Example 7",
+      "relativePath": "testcases/5effbb/7dd9f45c0bcd592473aa23d12cc47f4413ef20ac.html",
+      "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/7dd9f45c0bcd592473aa23d12cc47f4413ef20ac.html",
       "rulePage": "https://www.w3.org/WAI/standards-guidelines/act/rules/5effbb/proposed/"
     },
     {

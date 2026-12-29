@@ -6,7 +6,7 @@
       "name": "Total Validator",
       "release": {
         "@type": "Version",
-        "revision": "19.1.0"
+        "revision": "27.01"
       }
     },
     {
@@ -15,9 +15,9 @@
       "assertor": {
         "@id": "Total Validator",
         "@type": "Software",
-        "title": "Total Validator CI v19.1.0",
+        "title": "Total Validator CI v27.01",
         "description": "Total Validator checks websites are accessible, use valid HTML and CSS, have no broken links, and are free from spelling mistakes.",
-        "hasVersion": "19.1.0",
+        "hasVersion": "27.01",
         "homepage": "https://www.totalvalidator.com"
       },
       "assertions": [
@@ -8797,7 +8797,7 @@
     },
     {
       "@type": "TestSubject",
-      "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/c4a2fe12d5a48f7ace66475d3791e051ddefa807.html",
+      "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/d2abba923939b3ef37ff7900eb9d1d3f37993e53.html",
       "assertions": [
         {
           "@type": "Assertion",
@@ -8805,13 +8805,13 @@
             "title": "E958",
             "isPartOf": ["WCAG2:info-and-relationships"]
            },
-          "result": { "outcome": "earl:passed" }
+          "result": { "outcome": "earl:failed" }
         }
       ]
     },
     {
       "@type": "TestSubject",
-      "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/c4a2fe12d5a48f7ace66475d3791e051ddefa807.html",
+      "source": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/kb1m8s/d2abba923939b3ef37ff7900eb9d1d3f37993e53.html",
       "assertions": [
         {
           "@type": "Assertion",
@@ -8819,7 +8819,7 @@
             "title": "E961",
             "isPartOf": ["WCAG2:info-and-relationships"]
            },
-          "result": { "outcome": "earl:failed" }
+          "result": { "outcome": "earl:passed" }
         }
       ]
     },
